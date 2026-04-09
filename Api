@@ -1,0 +1,10 @@
+api/
+├── telegram.js          # Main bot handler
+├── webhook-setup.js     # Webhook setup utility
+└── admin.html           # Web admin panel
+
+src/
+├── config/
+│   └── remoteConfig.ts  # Frontend config manager
+└── context/
+    └── AuthContext.tsx  # Updated with remote user data
